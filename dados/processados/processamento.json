@@ -1,9 +1,9 @@
 {
   "periodo_referencia": "12/2026",
-  "data_geracao_conjunto": "2026-12-07",
-  "data_conexao_mais_recente": "2026-11-30",
-  "linhas_lidas": 4822231,
-  "linhas_validas": 4822231,
+  "data_geracao_conjunto": "2026-12-08",
+  "data_conexao_mais_recente": "2026-12-03",
+  "linhas_lidas": 4842156,
+  "linhas_validas": 4842156,
   "descartes": [
     {
       "motivo": "Potência instalada nula, zero ou negativa",
